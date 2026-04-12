@@ -18,3 +18,5 @@ python-dotenv
 ipykernel
 
 pydantic
+fastapi
+uvicorn
